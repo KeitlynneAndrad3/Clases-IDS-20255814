@@ -1,0 +1,3 @@
+A=10
+B=8
+print(int(A+B))
